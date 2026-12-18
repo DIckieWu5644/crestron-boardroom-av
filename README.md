@@ -4,6 +4,10 @@
 - **C# SIMPL# Pro 4-Series 程序**（双目标编译 `net6.0` 与 `net472`，直接生成可导入 4-Series 主机的 `.cpz`）
 - **HTML5 CH5 触控界面**（浅色系苹果磨砂玻璃风格、Apple Control Center 竖直音量推子、集成官方 `@crestron/ch5-crcomlib` + `@crestron/ch5-webxpanel`，内置 HTTP-only VC-4 与 HTTPS 4-Series 双模式兼容，使用 `ch5-cli archive` 打包生成 `.ch5z`）
 - **可复用 Antigravity Skill**（位于 `.agents/skills/crestron-ch5-html5/SKILL.md`，拉取本仓库到任意电脑都会自动加载 Crestron CH5 连接与打包规范）
+
+> **团队评审文档**：
+> - 架构分层与通信时序图：见 [`ARCHITECTURE.md`](./ARCHITECTURE.md)
+> - 团队 Skill 治理与人工 Code Review 规范：见 [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 - **自动化单元测试 (`xUnit`)** + **离线浏览器模拟器**（无真机时也可直接在浏览器里体验全部控制与状态反馈）
 
 ---
