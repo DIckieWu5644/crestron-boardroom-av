@@ -1,0 +1,12 @@
+{
+  "projectName": "BoardroomAV",
+  "version": "1.0.0",
+  "config": {
+    "controlSystem": {
+      "host": "",
+      "ipId": "0x03",
+      "port": 49200,
+      "roomId": ""
+    }
+  }
+}

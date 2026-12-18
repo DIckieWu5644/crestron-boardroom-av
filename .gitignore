@@ -1,0 +1,21 @@
+# .NET / C# Build Outputs
+csharp/**/bin/
+csharp/**/obj/
+csharp/.vs/
+*.user
+*.suo
+*.cache
+
+# Node / Vite / Generated CH5 Vendor Copies (regenerated automatically by vite build)
+html5/node_modules/
+html5/dist/
+html5/public/vendor/
+
+# Build Artifacts (regenerate anytime with .\build-all.ps1)
+release/temp/
+*.cpz
+*.ch5z
+
+# OS / Editor
+.DS_Store
+Thumbs.db

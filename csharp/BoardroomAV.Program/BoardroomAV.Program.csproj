@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Dual-target: net6.0 for modern 4-Series FW >= 2.8003 & VC-4; net472 for ALL 4-Series FW >= 2.0000 -->
+    <TargetFrameworks>net6.0;net472</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>BoardroomAV.Program</RootNamespace>
+    <AssemblyName>BoardroomAV</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Crestron AV Engineering</Authors>
+    <Description>Crestron 4-Series SIMPL# Pro Single-Room AV Control Program (Executive Boardroom A)</Description>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Crestron.SimplSharp.SDK.Program" Version="2.22.59" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BoardroomAV.Core\BoardroomAV.Core.csproj" />
+  </ItemGroup>
+
+</Project>

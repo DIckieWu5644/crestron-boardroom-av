@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net472</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>BoardroomAV.Core</RootNamespace>
+    <AssemblyName>BoardroomAV.Core</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Crestron AV Engineering</Authors>
+    <Description>Hardware-independent Single-Room AV Control Engine for Crestron 4-Series SIMPL# Pro</Description>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

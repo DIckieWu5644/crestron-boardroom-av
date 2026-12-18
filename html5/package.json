@@ -1,0 +1,21 @@
+{
+  "name": "boardroom-av-ch5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crestron CH5 HTML5 Single-Room AV Control Panel (Executive Boardroom A)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "archive": "ch5-cli archive -p BoardroomAV -d dist -o ../release",
+    "build:ch5z": "npm run build && npm run archive"
+  },
+  "dependencies": {
+    "@crestron/ch5-crcomlib": "^2.21.0",
+    "@crestron/ch5-webxpanel": "^2.8.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
